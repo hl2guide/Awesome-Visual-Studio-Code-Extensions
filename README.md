@@ -71,6 +71,7 @@ _All below links are at the official Marketplace website._
 | [Insert Date String](https://marketplace.visualstudio.com/items?itemName=jsynowiec.vscode-insertdatestring) | Inserts the current date and time according to configured format. |
 | [Log File Highlighter](https://marketplace.visualstudio.com/items?itemName=emilast.LogFileHighlighter) | Adds color highlighting to log files. |
 | [Markdown Checkboxes](https://marketplace.visualstudio.com/items?itemName=bierner.markdown-checkbox) | Adds checkbox support to the built-in markdown preview. |
+| [Pomodoro Timer & Focus Music](https://marketplace.visualstudio.com/items?itemName=nedio.pomodoro-focus-music) | Run Pomodoro-style coding sprints with instrumental focus music, reviews, and AI weekly recommendations inside VS Code. |
 | [Output Colorizer](https://marketplace.visualstudio.com/items?itemName=IBM.output-colorizer) | Syntax highlighting for log files. |
 | [Paste and Indent](https://marketplace.visualstudio.com/items?itemName=Rubymaniac.vscode-paste-and-indent) | Paste some code with "correct" indentation. |
 | [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense) | Autocompletes filenames. |
